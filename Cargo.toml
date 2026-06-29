@@ -1,0 +1,7 @@
+﻿[workspace]
+resolver = "2"
+members = [
+    "omnifs-core",
+    "omnifs-cli",
+    "omnifs-drivers",
+]
