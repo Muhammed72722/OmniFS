@@ -270,6 +270,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 **Built with ❤️ in Rust**
 
-[Report Bug](https://github.com/YOUR_USERNAME/OmniFS/issues) · [Request Feature](https://github.com/YOUR_USERNAME/OmniFS/issues)
+[Report Bug](https://github.com/Muhammed72722/OmniFS/issues) · [Request Feature](https://github.com/Muhammed72722/OmniFS/issues)
 
 </div>
