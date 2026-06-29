@@ -1,6 +1,9 @@
 [package]
 name = "omnifs-cli"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [dependencies]
+omnifs-core = { path = "../omnifs-core" }
+clap = { version = "4.4", features = ["derive"] }
+colored = "2.1"
