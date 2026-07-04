@@ -29,17 +29,15 @@ OmniFS is a **cross-platform file system toolkit** with both CLI and GUI interfa
 ## ✨ Features
 
 ### Currently Working
-- ✅ **Universal Detection** - Identify 20+ file system formats from magic numbers
+- ✅ **Universal Detection** - Identify 21+ file system formats from magic numbers
 - ✅ **NTFS Parser** - Read MFT entries, extract long filenames, timestamps, and file sizes
+- ✅ **ext4 Parser** - Superblock, block group descriptors, inode reading, directory parsing
+- ✅ **Btrfs/XFS/APFS/HFS+/F2FS/SquashFS Parsers** - Superblock parsing for all major formats
 - ✅ **Cross-Platform CLI** - Works on Windows, Linux, and macOS
+- ✅ **Modern GUI** - Beautiful egui-based interface with dark/light mode
 - ✅ **Human-Readable Output** - Beautiful terminal formatting with colors and emojis
-
-### Coming Soon
-- 🎨 **Modern GUI** - Tauri-based interface with disk visualization
-- 🔄 **ext4/Btrfs/XFS readers** - Full Linux file system support
-- 📄 **File extraction** - Recover files from any supported format
-- 💾 **Write support** - Experimental write capabilities
-- 🐍 **Python API** - Scripting and automation support
+- ✅ **Scan History** - Quick access to recently scanned devices
+- ✅ **Detailed FS Info** - Platform info, features, and technical details for each format
 
 ---
 
@@ -78,26 +76,39 @@ File Tree:
 Found: 88 files/directories
 ```
 
-### GUI Preview (Coming Soon)
+### GUI Preview
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│  OmniFS - Universal File System Browser                 │
+│  🔍 OmniFS              [Dark Mode: ✓] [🔄 Reset]      │
+│     Universal File System Detection Tool                │
 ├─────────────────────────────────────────────────────────┤
-│  [📁 Drives]  [🔍 Search]  [⚙️ Settings]               │
+│  📁 Device Path: [/dev/sda1____________] [🔎 Scan]     │
 ├─────────────────────────────────────────────────────────┤
 │                                                         │
-│  C: (NTFS) ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 256 GB     │
-│  ├─ 📁 Windows                                          │
-│  ├─ 📁 Users                                            │
-│  ├─ 📁 Program Files                                    │
-│  └─ 📄 pagefile.sys (16.0 GB)                          │
+│  📀 ext4                          ✓ Detected            │
+│  Linux Extended File System 4                           │
+│  Platform: Linux                                        │
 │                                                         │
-│  D: (ext4) ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 500 GB     │
-│  ├─ 📁 home                                             │
-│  ├─ 📁 etc                                              │
-│  └─ 📁 var                                              │
+│  ✨ Features ▼                                          │
+│    • Journaling                                         │
+│    • Extents                                            │
+│    • Delayed allocation                                 │
+│    • Large volume support                               │
 │                                                         │
+│  📊 Technical Details ▼                                 │
+│    Bytes analyzed: 131072                               │
+│    Confidence: 100%                                     │
+├─────────────────────────────────────────────────────────┤
+│  📜 Recent Scans ▼                                      │
+│    🐧 /dev/sda1 - ext4                                  │
+│    🪟 \\\\.\\C: - NTFS                                    │
+├─────────────────────────────────────────────────────────┤
+│  📚 Supported File Systems ▼                            │
+│    🪟 NTFS 💾 FAT32 💾 exFAT 🐧 ext2 🐧 ext3 🐧 ext4   │
+│    🐧 Btrfs 🐧 XFS ☀️ ZFS 🍎 APFS 🍎 HFS+ 🪟 ReFS     │
+│    📱 F2FS 📦 SquashFS 💿 UDF 💿 ISO9660 📦 CRAMFS    │
+│    📚 Minix 📝 JFS 🌲 ReiserFS                          │
 └─────────────────────────────────────────────────────────┘
 ```
 
